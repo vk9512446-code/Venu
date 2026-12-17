@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="description" content="Book trusted cabs, airport transfers and private South India tours from Devarakonda and Hyderabad with Garuda Tours & Travels. Get a free quote on WhatsApp.">
+  <title>Garuda Tours &amp; Travels | Devarakonda &amp; Hyderabad</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e6a82e'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial,sans-serif' font-size='42' font-weight='bold' fill='%230b1f3a'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #0b1f3a;
+      --navy-deep: #061224;
+      --navy-soft: #16395f;
+      --gold: #e6a82e;
+      --gold-light: #ffd879;
+      --ink: #172335;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --paper: #f7f8fa;
+      --white: #fff;
+      --green: #20b968;
+      --radius: 22px;
+      --shadow: 0 18px 50px rgba(11, 31, 58, .10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    img { display: block; max-width: 100%; }
+    .wrap { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
+    .eyebrow { color: #a76f0d; font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .section { padding: 88px 0; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
+    .section-head h2 { margin: 5px 0 0; color: var(--navy); font: 800 clamp(1.8rem, 3.2vw, 2.6rem)/1.15 "Manrope", sans-serif; letter-spacing: -.04em; }
+    .section-head p { max-width: 540px; margin: 10px 0 0; color: var(--muted); }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 0 20px; border: 0; border-radius: 12px; background: var(--gold); color: var(--navy-deep); font-weight: 800; cursor: pointer; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); background: var(--gold-light); }
+    .button-dark { background: var(--navy); color: var(--white); }
+    .button-dark:hover { background: var(--navy-soft); }
+    .button-green { background: var(--green); color: var(--white); }
+    .button-green:hover { background: #169e56; }
+    .button-outline { border: 1px solid rgba(255,255,255,.35); background: transparent; color: var(--white); }
+    .button-outline:hover { background: rgba(255,255,255,.1); }
+
+    .topbar { background: var(--navy-deep); color: #d7dfeb; font-size: .8rem; }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; min-height: 38px; }
+    .topbar strong { color: white; }
+    .topbar-links { display: flex; align-items: center; gap: 18px; }
+    .topbar a:hover { color: var(--gold-light); }
+    .header { position: sticky; z-index: 20; top: 0; background: rgba(11,31,58,.97); color: white; box-shadow: 0 8px 24px rgba(0,0,0,.12); backdrop-filter: blur(12px); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; flex-shrink: 0; }
+    .brand-mark { display: grid; width: 43px; height: 43px; place-items: center; border-radius: 13px; background: var(--gold); color: var(--navy); font: 900 1.25rem "Manrope", sans-serif; transform: rotate(-4deg); }
+    .brand-name { display: block; color: white; font: 800 1rem/1.1 "Manrope", sans-serif; letter-spacing: .08em; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--gold-light); font-size: .61rem; font-weight: 700; letter-spacing: .19em; }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a { color: #d8e0ec; font-size: .88rem; font-weight: 700; }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-actions .button { min-height: 42px; padding-inline: 15px; font-size: .82rem; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; background: transparent; color: white; font-size: 1.35rem; cursor: pointer; }
+
+    .hero { position: relative; overflow: hidden; background: var(--navy-deep); color: white; }
+    .hero::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,18,36,.94) 0%, rgba(6,18,36,.82) 48%, rgba(6,18,36,.38) 100%), url("https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=2000&q=85") center 48% / cover; content: ""; }
+    .hero-inner { position: relative; padding: 76px 0 64px; }
+    .hero-copy { max-width: 750px; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 9px; padding: 8px 13px; border: 1px solid rgba(255,216,121,.32); border-radius: 999px; background: rgba(230,168,46,.13); color: var(--gold-light); font-size: .78rem; font-weight: 800; }
+    .hero-badge span { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px rgba(230,168,46,.16); }
+    h1 { margin: 22px 0 16px; max-width: 780px; font: 800 clamp(2.55rem, 6vw, 4.65rem)/1.06 "Manrope", sans-serif; letter-spacing: -.055em; }
+    h1 em { color: var(--gold-light); font-style: normal; }
+    .hero-copy > p { max-width: 680px; margin: 0; color: #d9e2ef; font-size: clamp(1rem, 1.6vw, 1.15rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-points { display: flex; flex-wrap: wrap; gap: 18px 28px; margin-top: 32px; color: #e1e8f1; font-size: .85rem; font-weight: 600; }
+    .hero-points span::before { margin-right: 8px; color: var(--gold-light); content: "✓"; font-weight: 900; }
+    .quote-panel { display: grid; grid-template-columns: 1fr 1fr 1fr 1.1fr auto; gap: 12px; align-items: end; margin-top: 56px; padding: 20px; border: 1px solid rgba(255,255,255,.45); border-radius: 18px; background: white; color: var(--ink); box-shadow: var(--shadow); }
+    .field label { display: block; margin: 0 0 7px; color: #536276; font-size: .69rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .field input, .field select { width: 100%; height: 48px; padding: 0 12px; border: 1px solid #d5dde7; border-radius: 10px; outline: none; background: white; color: var(--ink); font-size: .88rem; font-weight: 600; }
+    .field input:focus, .field select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(230,168,46,.17); }
+    .quote-panel .button { min-height: 48px; white-space: nowrap; }
+
+    .trust-row { position: relative; margin-top: -1px; border-bottom: 1px solid var(--line); background: white; }
+    .trust-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 92px; padding: 14px; border-right: 1px solid var(--line); }
+    .trust-item:first-child { border-left: 1px solid var(--line); }
+    .trust-icon { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; border-radius: 13px; background: #fff3d8; font-size: 1.15rem; }
+    .trust-item strong { display: block; color: var(--navy); font-size: .87rem; }
+    .trust-item small { color: var(--muted); font-size: .74rem; }
+
+    .fleet-grid, .package-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: white; box-shadow: 0 8px 25px rgba(11,31,58,.045); transition: transform .22s ease, box-shadow .22s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .card-image { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #dce5ef; }
+    .card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .card-image.image-fallback { display: grid; place-items: center; background: linear-gradient(135deg, #102c4d, #315c80); }
+    .card-image.image-fallback::after { max-width: 80%; color: #fff; content: attr(data-fallback); font: 800 1rem "Manrope", sans-serif; text-align: center; }
+    .card-image.image-fallback img { display: none; }
+    .card:hover .card-image img { transform: scale(1.045); }
+    .image-label { position: absolute; left: 14px; bottom: 14px; padding: 7px 11px; border-radius: 8px; background: rgba(11,31,58,.9); color: white; font-size: .74rem; font-weight: 800; }
+    .card-body { padding: 20px; }
+    .card-body h3 { margin: 0; color: var(--navy); font: 800 1.17rem "Manrope", sans-serif; letter-spacing: -.025em; }
+    .card-body p { margin: 8px 0 0; color: var(--muted); font-size: .88rem; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+    .tag { padding: 5px 9px; border-radius: 7px; background: #f0f3f7; color: #43536a; font-size: .7rem; font-weight: 700; }
+    .card-footer { display: flex; gap: 9px; padding: 0 20px 20px; }
+    .card-footer .button { flex: 1; min-height: 42px; padding-inline: 10px; font-size: .78rem; }
+    .soft-section { border-block: 1px solid var(--line); background: white; }
+    .services-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 15px; }
+    .service-card { padding: 23px 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); }
+    .service-icon { display: grid; width: 46px; height: 46px; place-items: center; border-radius: 14px; background: var(--navy); color: var(--gold-light); font-size: 1.3rem; }
+    .service-card h3 { margin: 17px 0 5px; color: var(--navy); font: 800 1rem "Manrope", sans-serif; }
+    .service-card p { margin: 0; color: var(--muted); font-size: .82rem; }
+    .package-card .card-image { aspect-ratio: 16 / 9; }
+    .package-card .card-body { padding-bottom: 16px; }
+    .package-card .card-footer { padding-top: 0; }
+    .package-category { display: inline-block; margin-bottom: 10px; color: #a76f0d; font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .package-card h3 { min-height: 2.7em; }
+    .package-meta { margin-top: 12px; color: var(--muted); font-size: .78rem; font-weight: 700; }
+    .package-meta span { margin-right: 12px; }
+    .locations { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .location-card { position: relative; overflow: hidden; min-height: 260px; padding: 30px; border-radius: var(--radius); background: var(--navy); color: white; }
+    .location-card::after { position: absolute; right: -25px; bottom: -95px; width: 250px; height: 250px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; box-shadow: 0 0 0 28px rgba(255,255,255,.035), 0 0 0 58px rgba(255,255,255,.025); content: ""; }
+    .location-card:nth-child(2) { background: #173a60; }
+    .location-pin { display: inline-flex; padding: 6px 10px; border-radius: 999px; background: rgba(255,216,121,.14); color: var(--gold-light); font-size: .72rem; font-weight: 800; }
+    .location-card h3 { position: relative; z-index: 1; margin: 17px 0 8px; font: 800 1.45rem "Manrope", sans-serif; }
+    .location-card p { position: relative; z-index: 1; max-width: 470px; margin: 0; color: #d3deeb; font-size: .88rem; }
+    .location-link { position: relative; z-index: 1; display: inline-flex; margin-top: 22px; color: var(--gold-light); font-size: .84rem; font-weight: 800; }
+    .cta-band { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 32px; border-radius: 24px; background: #fff4dc; }
+    .cta-band h2 { margin: 0; color: var(--navy); font: 800 clamp(1.5rem,3vw,2.1rem)/1.2 "Manrope", sans-serif; letter-spacing: -.04em; }
+    .cta-band p { margin: 7px 0 0; color: #5b6675; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; flex-shrink: 0; }
+    .footer { padding: 55px 0 22px; background: var(--navy-deep); color: #cad4e1; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 45px; padding-bottom: 38px; }
+    .footer h3 { margin: 0 0 13px; color: white; font: 800 1rem "Manrope", sans-serif; }
+    .footer p, .footer a { color: #b7c4d4; font-size: .84rem; }
+    .footer p { max-width: 360px; margin: 13px 0 0; }
+    .footer-list { display: grid; gap: 8px; }
+    .footer a:hover { color: var(--gold-light); }
+    .copyright { display: flex; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.12); color: #8fa0b4; font-size: .74rem; }
+    .float-wa { position: fixed; z-index: 19; right: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 9px; padding: 13px 18px; border-radius: 999px; background: var(--green); color: white; box-shadow: 0 9px 28px rgba(32,185,104,.35); font-size: .85rem; font-weight: 800; transition: transform .2s ease; }
+    .float-wa:hover { transform: translateY(-3px); }
+    .float-wa span { font-size: 1.1rem; }
+
+    @media (max-width: 960px) {
+      .nav-links { gap: 16px; }
+      .nav-actions .button { display: none; }
+      .quote-panel { grid-template-columns: repeat(2, 1fr); }
+      .quote-panel .button { grid-column: span 2; }
+      .services-grid { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 32px, 560px); }
+      .section { padding: 65px 0; }
+      .section-head { align-items: start; flex-direction: column; margin-bottom: 25px; }
+      .topbar-inner { justify-content: center; min-height: 36px; }
+      .topbar-location { display: none; }
+      .header { position: sticky; }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: block; }
+      .nav-links { position: absolute; top: 68px; right: 0; left: 0; display: none; padding: 12px 20px 18px; border-top: 1px solid rgba(255,255,255,.12); background: var(--navy); }
+      .nav-links.open { display: grid; gap: 0; }
+      .nav-links a { padding: 12px 4px; border-bottom: 1px solid rgba(255,255,255,.08); }
+      .brand-mark { width: 39px; height: 39px; }
+      .hero-inner { padding: 58px 0 36px; }
+      .hero::before { background-position: 57% center; }
+      h1 { font-size: clamp(2.45rem, 11vw, 3.7rem); }
+      .hero-points { gap: 10px 16px; font-size: .77rem; }
+      .quote-panel { grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 38px; padding: 15px; }
+      .quote-panel .field:nth-child(3), .quote-panel .field:nth-child(4) { grid-column: span 2; }
+      .quote-panel .button { grid-column: span 2; }
+      .trust-grid { grid-template-columns: 1fr 1fr; }
+      .trust-item { justify-content: start; min-height: 76px; border-bottom: 1px solid var(--line); }
+      .trust-item:first-child { border-left: 0; }
+      .trust-item:nth-child(odd) { border-left: 0; }
+      .fleet-grid, .package-grid { grid-template-columns: 1fr; }
+      .fleet-grid .card { max-width: 520px; width: 100%; margin-inline: auto; }
+      .services-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .service-card { padding: 17px 14px; }
+      .service-card h3 { font-size: .9rem; }
+      .service-card p { font-size: .77rem; }
+      .locations { grid-template-columns: 1fr; }
+      .location-card { min-height: 230px; padding: 24px; }
+      .cta-band { align-items: start; flex-direction: column; padding: 25px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+      .footer-grid > div:first-child { grid-column: span 2; }
+      .copyright { flex-direction: column; }
+      .float-wa { right: 14px; bottom: 14px; width: 52px; height: 52px; justify-content: center; padding: 0; }
+      .float-wa strong { display: none; }
+    }
+    @media (max-width: 400px) {
+      .quote-panel { grid-template-columns: 1fr; }
+      .quote-panel .field:nth-child(n), .quote-panel .button { grid-column: auto; }
+      .services-grid { grid-template-columns: 1fr; }
+      .hero-actions .button { flex: 1; padding-inline: 12px; font-size: .84rem; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-grid > div:first-child { grid-column: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="topbar-location">Serving <strong>Devarakonda &amp; Hyderabad</strong>, Telangana · 24/7</span>
+      <div class="topbar-links">
+        <a href="tel:+919949448492">☎ +91 99494 48492</a>
+        <a href="https://wa.me/919949448492?text=Hello%20Garuda%20Tours%20%26%20Travels%2C%20I%20need%20a%20travel%20quote." target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Garuda Tours and Travels home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span><span class="brand-name">GARUDA</span><span class="brand-sub">TOURS &amp; TRAVELS</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#fleet">Our Fleet</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Tour Packages</a>
+        <a href="#locations">Locations</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="button button-green" href="https://wa.me/919949448492?text=Hello%20Garuda%20Tours%20%26%20Travels%2C%20please%20share%20a%20free%20quote." target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge"><span aria-hidden="true"></span> 24/7 Cabs, Airport Transfers &amp; South India Tours</div>
+          <h1>Your journey, <em>our care.</em><br>Travel with Garuda.</h1>
+          <p>Reliable local cabs and private tours from Devarakonda and Hyderabad. Ride in a clean, comfortable AC vehicle with an experienced chauffeur.</p>
+          <div class="hero-actions">
+            <a class="button" href="#quote">Plan your trip <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="tel:+919949448492">Call +91 99494 48492</a>
+          </div>
+          <div class="hero-points">
+            <span>Doorstep pickup</span><span>Experienced drivers</span><span>Free quote, no obligation</span>
+          </div>
+        </div>
+
+        <form class="quote-panel" id="quote">
+          <div class="field">
+            <label for="pickup">Pickup location</label>
+            <input id="pickup" name="pickup" type="text" value="Devarakonda" required>
+          </div>
+          <div class="field">
+            <label for="destination">Destination</label>
+            <input id="destination" name="destination" type="text" value="Hyderabad" required>
+          </div>
+          <div class="field">
+            <label for="travel-date">Travel date</label>
+            <input id="travel-date" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="vehicle">Vehicle preference</label>
+            <select id="vehicle" name="vehicle">
+              <option>Maruti Suzuki Swift · 4+1</option>
+              <option selected>Toyota Innova Crysta · 6+1 / 7+1</option>
+              <option>Force Tempo Traveller · 12 / 14 / 17</option>
+            </select>
+          </div>
+          <button class="button" type="submit">Request a quote <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <div class="trust-row" aria-label="Service highlights">
+      <div class="wrap trust-grid">
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">◷</span><span><strong>Available 24/7</strong><small>Call or WhatsApp anytime</small></span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">✦</span><span><strong>Comfort first</strong><small>Clean, maintained vehicles</small></span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">⌖</span><span><strong>Local expertise</strong><small>Devarakonda &amp; Hyderabad</small></span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">♡</span><span><strong>Made for every trip</strong><small>Families, groups &amp; business</small></span></div>
+      </div>
+    </div>
+
+    <section class="section" id="fleet">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow">Comfort for every kind of trip</span><h2>Choose your ride</h2><p>From a quick airport run to a family pilgrimage, find the right vehicle for your journey.</p></div>
+          <a class="button button-dark" href="#quote">Get a vehicle quote <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="fleet-grid">
+          <article class="card">
+            <div class="card-image" data-fallback="Maruti Suzuki Swift"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Comfortable compact car for local and outstation travel" loading="lazy"><span class="image-label">4+1 seater · AC</span></div>
+            <div class="card-body"><h3>Maruti Suzuki Swift</h3><p>A practical, comfortable choice for city travel, airport transfers and one-way drops.</p><div class="tag-row"><span class="tag">City rides</span><span class="tag">Airport drops</span><span class="tag">One-way trips</span></div></div>
+            <div class="card-footer"><a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20please%20share%20a%20quote%20for%20a%20Swift." target="_blank" rel="noopener noreferrer">Ask for a quote</a></div>
+          </article>
+          <article class="card">
+            <div class="card-image" data-fallback="Toyota Innova Crysta"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Spacious family vehicle for comfortable highway journeys" loading="lazy"><span class="image-label">6+1 / 7+1 seater · AC</span></div>
+            <div class="card-body"><h3>Toyota Innova Crysta</h3><p>Extra room and comfort for family holidays, pilgrimages and longer highway journeys.</p><div class="tag-row"><span class="tag">Family trips</span><span class="tag">Outstation</span><span class="tag">Airport pickup</span></div></div>
+            <div class="card-footer"><a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20please%20share%20a%20quote%20for%20an%20Innova%20Crysta." target="_blank" rel="noopener noreferrer">Ask for a quote</a></div>
+          </article>
+          <article class="card">
+            <div class="card-image" data-fallback="Force Tempo Traveller"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Passenger van for group tours and family events" loading="lazy"><span class="image-label">12 / 14 / 17 seater · AC</span></div>
+            <div class="card-body"><h3>Force Tempo Traveller</h3><p>Bring everyone along with a spacious group vehicle for events, tours and pilgrimages.</p><div class="tag-row"><span class="tag">Group tours</span><span class="tag">Weddings</span><span class="tag">Push-back seats</span></div></div>
+            <div class="card-footer"><a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20please%20share%20a%20quote%20for%20a%20Tempo%20Traveller." target="_blank" rel="noopener noreferrer">Ask for a quote</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow">Wherever you're headed</span><h2>Travel made simple</h2><p>Tell us where you’re going. We’ll help you plan the ride that suits your day.</p></div>
+        </div>
+        <div class="services-grid">
+          <article class="service-card"><span class="service-icon" aria-hidden="true">↗</span><h3>Outstation cabs</h3><p>One-way drops and round trips from Devarakonda and Hyderabad.</p></article>
+          <article class="service-card"><span class="service-icon" aria-hidden="true">✈</span><h3>Airport transfers</h3><p>Pre-arranged pickups and drop-offs for Hyderabad RGIA.</p></article>
+          <article class="service-card"><span class="service-icon" aria-hidden="true">ॐ</span><h3>Pilgrimage trips</h3><p>Private rides for temple visits, darshan and spiritual journeys.</p></article>
+          <article class="service-card"><span class="service-icon" aria-hidden="true">♧</span><h3>Family &amp; group tours</h3><p>Comfortable vehicles for holidays, celebrations and group travel.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow">Explore South India</span><h2>Find your next getaway</h2><p>Popular ideas for a day out, a temple visit or a longer escape. Ask us to tailor a trip to your plans.</p></div>
+          <a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20I%27d%20like%20to%20plan%20a%20tour." target="_blank" rel="noopener noreferrer">Plan a custom tour <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="package-grid">
+          <article class="card package-card"><div class="card-image" data-fallback="Srisailam Temple"><img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Temple architecture" loading="lazy"><span class="image-label">Pilgrimage</span></div><div class="card-body"><span class="package-category">Srisailam</span><h3>Mallikarjuna Temple Darshan</h3><p>Plan a peaceful temple visit with a scenic drive through the Nallamala region.</p><div class="package-meta"><span>⏱ 1N / 2D</span><span>Private AC ride</span></div></div><div class="card-footer"><a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20please%20share%20a%20quote%20for%20a%20Srisailam%20trip." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a></div></article>
+          <article class="card package-card"><div class="card-image" data-fallback="Nagarjuna Sagar"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Waterfall surrounded by green landscape" loading="lazy"><span class="image-label">Weekend</span></div><div class="card-body"><span class="package-category">Nagarjuna Sagar</span><h3>Dam &amp; Ethipothala Falls</h3><p>Make a day of it with a scenic drive, waterfall views and time to explore.</p><div class="package-meta"><span>⏱ 1 day</span><span>Flexible stops</span></div></div><div class="card-footer"><a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20please%20share%20a%20quote%20for%20Nagarjuna%20Sagar%20and%20Ethipothala." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a></div></article>
+          <article class="card package-card"><div class="card-image" data-fallback="Araku &amp; Vizag"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Green mountain valley in South India" loading="lazy"><span class="image-label">Hills &amp; coast</span></div><div class="card-body"><span class="package-category">Araku &amp; Vizag</span><h3>Valley and Coastal Escape</h3><p>Discover hill views, caves and the coast on a longer family getaway.</p><div class="package-meta"><span>⏱ 3N / 4D</span><span>Custom itinerary</span></div></div><div class="card-footer"><a class="button button-dark" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20please%20share%20a%20quote%20for%20an%20Araku%20and%20Vizag%20tour." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="locations">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow">Right around the corner</span><h2>Local service, wider journeys</h2><p>Arrange a pickup from either hub and travel to your destination with confidence.</p></div>
+        </div>
+        <div class="locations">
+          <article class="location-card"><span class="location-pin">📍 Devarakonda branch</span><h3>Devarakonda &amp; nearby mandals</h3><p>Doorstep pickups for Hyderabad city, airport transfers, hospital visits, weddings and temple trips.</p><a class="location-link" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20I%20need%20a%20pickup%20from%20Devarakonda." target="_blank" rel="noopener noreferrer">Arrange a Devarakonda pickup →</a></article>
+          <article class="location-card"><span class="location-pin">📍 Hyderabad branch</span><h3>Hyderabad &amp; Shamshabad RGIA</h3><p>Pickups across LB Nagar, Saroornagar, Gachibowli, Secunderabad and Hyderabad airport.</p><a class="location-link" href="https://wa.me/919949448492?text=Hello%20Garuda%2C%20I%20need%20a%20pickup%20from%20Hyderabad." target="_blank" rel="noopener noreferrer">Arrange a Hyderabad pickup →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta-band">
+          <div><h2>Ready to get moving?</h2><p>Share your route and travel date. We’ll help you with a free quote.</p></div>
+          <div class="cta-actions"><a class="button button-dark" href="tel:+919949448492">Call us</a><a class="button button-green" href="https://wa.me/919949448492?text=Hello%20Garuda%20Tours%20%26%20Travels%2C%20I%27d%20like%20a%20free%20travel%20quote." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">G</span><span><span class="brand-name">GARUDA</span><span class="brand-sub">TOURS &amp; TRAVELS</span></span></a><p>Local cab, airport transfer and private tour services from Devarakonda and Hyderabad, Telangana.</p></div>
+        <div><h3>Contact</h3><div class="footer-list"><a href="tel:+919949448492">+91 99494 48492</a><a href="https://wa.me/919949448492?text=Hello%20Garuda%20Tours%20%26%20Travels" target="_blank" rel="noopener noreferrer">WhatsApp · Available 24/7</a><span>Devarakonda &amp; Hyderabad, Telangana</span></div></div>
+        <div><h3>Explore</h3><div class="footer-list"><a href="#fleet">Our fleet</a><a href="#services">Travel services</a><a href="#packages">Tour ideas</a><a href="#locations">Pickup locations</a></div></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> Garuda Tours &amp; Travels. All rights reserved.</span><span>Travel safely. Travel with Garuda.</span></div>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/919949448492?text=Hello%20Garuda%20Tours%20%26%20Travels%2C%20I%27d%20like%20a%20free%20quote." target="_blank" rel="noopener noreferrer" aria-label="Chat with Garuda Tours and Travels on WhatsApp"><span aria-hidden="true">◉</span><strong>WhatsApp Quote</strong></a>
+
+  <script>
+    const form = document.getElementById("quote");
+    const dateInput = document.getElementById("travel-date");
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    dateInput.min = localToday;
+    dateInput.value = localToday;
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const details = new FormData(form);
+      const message = [
+        "Hello Garuda Tours & Travels! I would like a free trip quote.",
+        `Pickup: ${details.get("pickup").trim()}`,
+        `Destination: ${details.get("destination").trim()}`,
+        `Travel date: ${details.get("date")}`,
+        `Vehicle: ${details.get("vehicle")}`
+      ].join("\n");
+      window.open(`https://wa.me/919949448492?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    });
+
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+    });
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation menu");
+      }
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.querySelectorAll(".card-image img").forEach((image) => {
+      image.addEventListener("error", () => image.parentElement.classList.add("image-fallback"), { once: true });
+    });
+  </script>
+</body>
+</html>
